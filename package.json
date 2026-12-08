@@ -1,0 +1,37 @@
+{
+  "name": "skeletonkit",
+  "version": "1.0.0",
+  "description": "Reusable, themeable loading skeletons for React — text, cards, tables, avatars and custom animations.",
+  "type": "module",
+  "main": "./dist/skeletonkit.cjs",
+  "module": "./dist/skeletonkit.js",
+  "exports": {
+    ".": {
+      "import": "./dist/skeletonkit.js",
+      "require": "./dist/skeletonkit.cjs"
+    },
+    "./style.css": "./dist/skeletonkit.css"
+  },
+  "files": ["dist"],
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:lib && npm run build:demo",
+    "build:lib": "vite build --config vite.lib.config.js",
+    "build:demo": "vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.11"
+  },
+  "keywords": ["react", "skeleton", "loading", "placeholder", "shimmer", "ui"],
+  "author": "Edin",
+  "license": "MIT"
+}
